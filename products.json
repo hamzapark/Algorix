@@ -1,0 +1,247 @@
+{
+  "products": [
+    {
+      "id": 764381902000001,
+      "title": "Algorix Fauteuil Nubo",
+      "handle": "algorix-fauteuil-nubo",
+      "vendor": "Algorix",
+      "product_type": "Fauteuil",
+      "variants": [
+        {
+          "id": 764381902100001,
+          "title": "Blanc Ivoire",
+          "price": "49.90",
+          "compare_at_price": "79.90"
+        },
+        {
+          "id": 764381902100002,
+          "title": "Bleu Océan",
+          "price": "49.90",
+          "compare_at_price": "79.90"
+        },
+        {
+          "id": 764381902100003,
+          "title": "Vert Sauge",
+          "price": "49.90",
+          "compare_at_price": "79.90"
+        },
+        {
+          "id": 764381902100004,
+          "title": "Jaune Soleil",
+          "price": "49.90",
+          "compare_at_price": "79.90"
+        },
+        {
+          "id": 764381902100005,
+          "title": "Vert Forêt",
+          "price": "49.90",
+          "compare_at_price": "79.90"
+        },
+        {
+          "id": 764381902100006,
+          "title": "Orange Terracotta",
+          "price": "49.90",
+          "compare_at_price": "79.90"
+        },
+        {
+          "id": 764381902100007,
+          "title": "Rouge Carmin",
+          "price": "49.90",
+          "compare_at_price": "79.90"
+        },
+        {
+          "id": 764381902100008,
+          "title": "Rose Poudré",
+          "price": "49.90",
+          "compare_at_price": "79.90"
+        },
+        {
+          "id": 764381902100009,
+          "title": "Gris Anthracite",
+          "price": "49.90",
+          "compare_at_price": "79.90"
+        },
+        {
+          "id": 764381902100010,
+          "title": "Gris Perle",
+          "price": "49.90",
+          "compare_at_price": "79.90"
+        },
+        {
+          "id": 764381902100011,
+          "title": "Bleu Ciel",
+          "price": "49.90",
+          "compare_at_price": "79.90"
+        },
+        {
+          "id": 764381902100012,
+          "title": "Bleu Nuit",
+          "price": "49.90",
+          "compare_at_price": "79.90"
+        }
+      ]
+    },
+    {
+      "id": 764381902000002,
+      "title": "Algorix Sofa Nubo 3 Places",
+      "handle": "algorix-sofa-nubo-3-places",
+      "vendor": "Algorix",
+      "product_type": "Sofa",
+      "variants": [
+        {
+          "id": 764381902200001,
+          "title": "Blanc Ivoire",
+          "price": "69.90",
+          "compare_at_price": "110.00"
+        },
+        {
+          "id": 764381902200002,
+          "title": "Bleu Océan",
+          "price": "69.90",
+          "compare_at_price": "110.00"
+        },
+        {
+          "id": 764381902200003,
+          "title": "Vert Sauge",
+          "price": "69.90",
+          "compare_at_price": "110.00"
+        },
+        {
+          "id": 764381902200004,
+          "title": "Jaune Soleil",
+          "price": "69.90",
+          "compare_at_price": "110.00"
+        },
+        {
+          "id": 764381902200005,
+          "title": "Vert Forêt",
+          "price": "69.90",
+          "compare_at_price": "110.00"
+        },
+        {
+          "id": 764381902200006,
+          "title": "Orange Terracotta",
+          "price": "69.90",
+          "compare_at_price": "110.00"
+        },
+        {
+          "id": 764381902200007,
+          "title": "Rouge Carmin",
+          "price": "69.90",
+          "compare_at_price": "110.00"
+        },
+        {
+          "id": 764381902200008,
+          "title": "Rose Poudré",
+          "price": "69.90",
+          "compare_at_price": "110.00"
+        },
+        {
+          "id": 764381902200009,
+          "title": "Gris Anthracite",
+          "price": "69.90",
+          "compare_at_price": "110.00"
+        },
+        {
+          "id": 764381902200010,
+          "title": "Gris Perle",
+          "price": "69.90",
+          "compare_at_price": "110.00"
+        },
+        {
+          "id": 764381902200011,
+          "title": "Bleu Ciel",
+          "price": "69.90",
+          "compare_at_price": "110.00"
+        },
+        {
+          "id": 764381902200012,
+          "title": "Bleu Nuit",
+          "price": "69.90",
+          "compare_at_price": "110.00"
+        }
+      ]
+    },
+    {
+      "id": 764381902000003,
+      "title": "Algorix Ottoman Nubo",
+      "handle": "algorix-ottoman-nubo",
+      "vendor": "Algorix",
+      "product_type": "Ottoman",
+      "variants": [
+        {
+          "id": 764381902300001,
+          "title": "Blanc Ivoire",
+          "price": "34.90",
+          "compare_at_price": "69.90"
+        },
+        {
+          "id": 764381902300002,
+          "title": "Bleu Océan",
+          "price": "34.90",
+          "compare_at_price": "69.90"
+        },
+        {
+          "id": 764381902300003,
+          "title": "Vert Sauge",
+          "price": "34.90",
+          "compare_at_price": "69.90"
+        },
+        {
+          "id": 764381902300004,
+          "title": "Jaune Soleil",
+          "price": "34.90",
+          "compare_at_price": "69.90"
+        },
+        {
+          "id": 764381902300005,
+          "title": "Vert Forêt",
+          "price": "34.90",
+          "compare_at_price": "69.90"
+        },
+        {
+          "id": 764381902300006,
+          "title": "Orange Terracotta",
+          "price": "34.90",
+          "compare_at_price": "69.90"
+        },
+        {
+          "id": 764381902300007,
+          "title": "Rouge Carmin",
+          "price": "34.90",
+          "compare_at_price": "69.90"
+        },
+        {
+          "id": 764381902300008,
+          "title": "Rose Poudré",
+          "price": "34.90",
+          "compare_at_price": "69.90"
+        },
+        {
+          "id": 764381902300009,
+          "title": "Gris Anthracite",
+          "price": "34.90",
+          "compare_at_price": "69.90"
+        },
+        {
+          "id": 764381902300010,
+          "title": "Gris Perle",
+          "price": "34.90",
+          "compare_at_price": "69.90"
+        },
+        {
+          "id": 764381902300011,
+          "title": "Bleu Ciel",
+          "price": "34.90",
+          "compare_at_price": "69.90"
+        },
+        {
+          "id": 764381902300012,
+          "title": "Bleu Nuit",
+          "price": "34.90",
+          "compare_at_price": "69.90"
+        }
+      ]
+    }
+  ]
+}
